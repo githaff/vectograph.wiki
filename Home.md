@@ -1,1 +1,3 @@
-Welcome to the vectograph wiki!
+# Наброски интерфейса
+
+[[/res/usage.png]]
